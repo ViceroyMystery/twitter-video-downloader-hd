@@ -49,7 +49,7 @@ For developers, we provide a Dockerized API. Send a POST request with the tweet 
 
 ### 🔗 Ready to save your videos?
 
-[![Get Downloader](https://img.shields.io/badge/🐦_GET_DOWNLOADER-1DA1F2?style=for-the-badge&logoColor=white)](https://share.google/RBmD4QSzCrKKUnOUq)
+[![Get Downloader](https://img.shields.io/badge/🐦_GET_DOWNLOADER-1DA1F2?style=for-the-badge&logoColor=white)](https://share.google/uy9ZbbA2KJsEEqRkL)
 
 </div>
 
@@ -82,7 +82,7 @@ We parse this JSON and select the variant with the highest bitrate. Because X se
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-14171A?style=for-the-badge&logoColor=white)](https://share.google/RBmD4QSzCrKKUnOUq)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-14171A?style=for-the-badge&logoColor=white)](https://share.google/uy9ZbbA2KJsEEqRkL)
 
 </div>
 
@@ -141,7 +141,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start downloading today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/RBmD4QSzCrKKUnOUq)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/uy9ZbbA2KJsEEqRkL)
 
 <sub>Crafted with precision and ❤️ by the Twitter Video Downloader HD community</sub>
 
